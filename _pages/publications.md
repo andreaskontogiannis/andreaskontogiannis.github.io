@@ -29,9 +29,17 @@ _<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/260
 (2027) <i><b> 
 The Complexity of Computing Nash Equilibria in Colonel Blotto Games </b> </i> 
 <br/> 
-V. Pollatos<sup>*</sup> and <u>A. Kontogiannis<sup>*</sup></u>.
+V. Pollatos</sup> and <u>A. Kontogiannis</sup></u>.
 <br/> 
 _<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
+
+<br/>
+(2027) <i><b> 
+On The Complexity of Computing Nash Equilibria in Two-Player Colonel Blotto Games </b> </i> 
+<br/> 
+V. Pollatos<sup>*</sup> and <u>A. Kontogiannis<sup>*</sup></u>.
+<br/> 
+_<font color="red">AAAI 2027</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
 
 <br/>
 (2027) <i><b> 
