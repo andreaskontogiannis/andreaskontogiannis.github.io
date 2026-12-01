@@ -122,7 +122,7 @@ The Computational Complexity of Avoiding Strict Saddle Points in Constrained Opt
 <br/> 
 [αβ] <u>A. Kontogiannis</u>, I. Panageas, and V. Pollatos.
 <br/>
-_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
+_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2604.02285) 
 - <i> The Computational Complexity of Finding Second-Order Stationary Points </i> 
 <br/> 
 <u>A. Kontogiannis</u><sup>*</sup>, V. Pollatos<sup>*</sup>, S. Kanellopoulos, P. Mertikopoulos, A. Pagourtzis, and I. Panageas.
