@@ -107,7 +107,7 @@ _<font color="red">SODA 2027</font>_ [[pdf]](https://arxiv.org/abs/2607.10897) [
 - <i> 
 The Complexity of Computing Nash Equilibria in Colonel Blotto Games </i> 
 <br/> 
-V. Pollatos<sup>*</sup> and <u>A. Kontogiannis</u><sup>*</sup>.
+V. Pollatos</sup> and <u>A. Kontogiannis</u></sup>.
 <br/> 
 _<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
 On The Complexity of Computing Nash Equilibria in Two-Player Colonel Blotto Games </i> 
