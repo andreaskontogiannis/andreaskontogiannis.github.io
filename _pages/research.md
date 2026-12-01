@@ -13,7 +13,7 @@ Below, I outline the main research pillars of my work.
 
 ### _<font color="MediumSeaGreen">Equilibrium computation & complexity </font>_
 
-This research pillar investigates the complexity of fundamental problems in algorithmic game theory and non-convex optimization.
+This research pillar investigates the complexity of fundamental problems in algorithmic game theory and equilibrium complexity.
 
 <details class="research-toggle" markdown="1">
 <summary><span style="color:blue">Equilibrium Selection, Positive Index Nash Equilibria & PPADS</span> <span class="toggle-symbol"></span></summary>
