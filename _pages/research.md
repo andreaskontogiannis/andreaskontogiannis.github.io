@@ -90,7 +90,7 @@ V. Pollatos<sup>*</sup> and <u>A. Kontogiannis</u><sup>*</sup>.
 <br/> 
 _<font color="red">AAAI 2027</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
 
-### _<font color="MediumSeaGreen">Equilibrium computation & complexity </font>_
+### _<font color="MediumSeaGreen">Nonconvex optimization, saddle-point avoidance & complexity </font>_
 
 This research pillar investigates the complexity of fundamental problems in saddle point avoidance and non-convex optimization.
 
