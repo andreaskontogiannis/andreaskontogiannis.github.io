@@ -11,7 +11,7 @@ In general, my research spans algorithmic game theory, online learning, optimiza
 The ultimate goal of my research is to develop theoretically principled solutions to algorithmic challenges, drawing inspiration from modern decision-making environments and AI, in order to bridge the gap between real-world application and fundamental computational understanding.
 Below, I outline the main research pillars of my work.
 
-### _<font color="MediumSeaGreen">The complexity of finding equilibria and stationary points </font>_
+### _<font color="MediumSeaGreen">Equilibrium computation & complexity </font>_
 
 This research pillar investigates the complexity of fundamental problems in algorithmic game theory and non-convex optimization.
 
@@ -34,27 +34,6 @@ We prove that finding an exact positive-index Nash equilibrium in a nondegenerat
 </div>
 
 Our result reveals a computational distinction between equilibrium existence and equilibrium selection. Finding an arbitrary Nash equilibrium is PPAD-complete; requiring positive index captures the potentially larger class PPADS. These classes reflect two versions of the same directed parity principle: given a source, PPAD allows finding another source or a sink, whereas PPADS requires finding a sink. Our result also establishes a *parsimonious reduction*: the endpoints representing solutions of the underlying directed graph correspond one-to-one with the Nash equilibria of the constructed game. Our construction preserves the index—sources correspond to negative-index equilibria and sinks to positive-index equilibria—and produces globally nondegenerate games.
-
-<div style="clear: both;"></div>
-</details>
-
-<details class="research-toggle" markdown="1">
-<summary><span style="color:blue">Second-Order Stationary Points</span> <span class="toggle-symbol"></span></summary>
-
-Our goal is to advance the computational understanding of finding *second-order stationary points* (SOSPs) in non-convex optimization. Such points are of remarkable interest for the ML/optimization community, since widely used optimizers—including Gradient Descent—can theoretically get stuck in first-order stationary points (FOSPs) that may correspond to problematic *strict saddle points*. Therefore, our main research question is the following:
-
-<div style="float: right; margin: 0 0 20px 20px; width: 35%;">
-<img src="{{ site.baseurl }}/images/sosp_3d.png" alt="Research Figure" style="width: 100%; border-radius: 5px;">
-<p style="font-size: 0.8em; line-height: 1.2; color: grey;">
-  <!-- <em>Figure 1: Visualization of no-regret dynamics in polyhedral games.</em> -->
-</p>
-</div>
-
-> *What is the computational complexity of avoiding strict saddle points both in unconstrained and constrained non-convex optimization?*
-
-#### _<font color="blue">Our contribution and its significance</font>_
-
-We proved that the problem is *PLS-complete* both in constrained [(arXiv 2026)](https://arxiv.org/abs/2604.02285) and unconstrained [(ICML 2024)](https://openreview.net/forum?id=t8WDBcegae) optimization; thereby resolving important open questions in the field. Our results imply that unless PLS $\subseteq$ PPAD (which is widely believed not to hold), there exists no iterative algorithm with a continuous, efficiently implementable update rule (such as Gradient Descent or Newton's method) for finding SOSPs! Last but not least, our result in the constrained setting yields the first problem defined in a compact domain to be shown PLS-complete beyond the canonical <span style="font-variant: small-caps;">Real-LocalOpt</span>.
 
 <div style="clear: both;"></div>
 </details>
@@ -93,12 +72,6 @@ In [(SODA 2027)](https://arxiv.org/abs/2607.10897), we proved that computing an 
 <br/> 
 _<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2609.23879) 
 - <i>
-The Computational Complexity of Avoiding Strict Saddle Points in Constrained Optimization </i> 
-<br/> 
-[αβ] <u>A. Kontogiannis</u>, I. Panageas, and V. Pollatos.
-<br/>
-_<font color="orange">arXiv preprint</font>_ [[pdf]](https://arxiv.org/abs/2604.02285) [[slides]](https://drive.google.com/file/d/1vsN9oMapWCNYvrihfTctNLyOGD5gVVF2/view?usp=sharing)
-- <i>
 The Complexity of Computing Coarse Correlated Equilibria in Markov Games with a Single Controller </i> 
 <br/> 
 [αβ] G. Farina, <u>A. Kontogiannis</u>, I. Panageas, and V. Pollatos.
@@ -115,6 +88,40 @@ On The Complexity of Computing Nash Equilibria in Two-Player Colonel Blotto Game
 <br/> 
 V. Pollatos<sup>*</sup> and <u>A. Kontogiannis</u><sup>*</sup>.
 <br/> 
+_<font color="red">AAAI 2027</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
+
+### _<font color="MediumSeaGreen">Equilibrium computation & complexity </font>_
+
+This research pillar investigates the complexity of fundamental problems in saddle point avoidance and non-convex optimization.
+
+<details class="research-toggle" markdown="1">
+<summary><span style="color:blue">Second-Order Stationary Points</span> <span class="toggle-symbol"></span></summary>
+
+Our goal is to advance the computational understanding of finding *second-order stationary points* (SOSPs) in non-convex optimization. Such points are of remarkable interest for the ML/optimization community, since widely used optimizers—including Gradient Descent—can theoretically get stuck in first-order stationary points (FOSPs) that may correspond to problematic *strict saddle points*. Therefore, our main research question is the following:
+
+<div style="float: right; margin: 0 0 20px 20px; width: 35%;">
+<img src="{{ site.baseurl }}/images/sosp_3d.png" alt="Research Figure" style="width: 100%; border-radius: 5px;">
+<p style="font-size: 0.8em; line-height: 1.2; color: grey;">
+  <!-- <em>Figure 1: Visualization of no-regret dynamics in polyhedral games.</em> -->
+</p>
+</div>
+
+> *What is the computational complexity of avoiding strict saddle points both in unconstrained and constrained non-convex optimization?*
+
+#### _<font color="blue">Our contribution and its significance</font>_
+
+We proved that the problem is *PLS-complete* both in constrained [(arXiv 2026)](https://arxiv.org/abs/2604.02285) and unconstrained [(ICML 2024)](https://openreview.net/forum?id=t8WDBcegae) optimization; thereby resolving important open questions in the field. Our results imply that unless PLS $\subseteq$ PPAD (which is widely believed not to hold), there exists no iterative algorithm with a continuous, efficiently implementable update rule (such as Gradient Descent or Newton's method) for finding SOSPs! Last but not least, our result in the constrained setting yields the first problem defined in a compact domain to be shown PLS-complete beyond the canonical <span style="font-variant: small-caps;">Real-LocalOpt</span>.
+
+<div style="clear: both;"></div>
+</details>
+
+<u><strong>Publications</strong></u>
+
+- <i>
+The Computational Complexity of Avoiding Strict Saddle Points in Constrained Optimization </i> 
+<br/> 
+[αβ] <u>A. Kontogiannis</u>, I. Panageas, and V. Pollatos.
+<br/>
 _<font color="red">AAAI 2027</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
 - <i> The Computational Complexity of Finding Second-Order Stationary Points </i> 
 <br/> 
