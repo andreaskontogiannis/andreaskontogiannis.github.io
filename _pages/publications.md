@@ -8,6 +8,13 @@ redirect_from:
 ---
 
 # Publications
+<br/>
+(2027) <i><b> 
+The Computational Landscape of Constrained Cubic Regularization and Quadratic Programming </b> </i> 
+<br/> 
+[αβ] <u>A. Kontogiannis</u>, A. Pagourtzis, and I. Panageas.
+<br/> 
+_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2612.28880v1) 
 
 <br/>
 (2027) <i><b> 
