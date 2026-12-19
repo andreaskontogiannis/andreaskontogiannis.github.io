@@ -21,8 +21,8 @@ _<font color="red">I expect to complete my PhD in Summer 2027 and am seeking pos
 In general, my research lies at the interface of theoretical computer science with algorithmic game theory, optimization, reinforcement learning, and computational complexity. Current areas of interest include: 
 * Computing/Learning equilibria in structured games (e.g., Markov games, polyhedral games)
 * The computational complexity of hard problems in game theory and nonconvex optimization
-* Saddle-point avoidance and second-order stationary points
-* No-regret learning under imperfect information
+* Nonconvex optimization, saddle-point avoidance, and complexity
+* No-regret learning and learning in games
 
 ## Recent News
 - 2026.12: New paper on the complexity of constrained cubic regularization and quadratic programming.
