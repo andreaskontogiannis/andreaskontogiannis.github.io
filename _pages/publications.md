@@ -57,6 +57,14 @@ The Complexity of Computing Coarse Correlated Equilibria in Markov Games with a 
 _<font color="red">SODA 2027</font>_ [[paper]](https://arxiv.org/abs/2607.10897) [[slides]](https://drive.google.com/file/d/1MRk7Te5hsS4LU67MPbxhZ-XUDruYXjm9/view?usp=sharing)
 
 <br/>
+(2027) <i><b> 
+AmongUs-X: Benchmarking Strategic Deception in LLMs via Theory-of-Mind Metrics </b> </i> 
+<br/> 
+K. Mirakhor, B. Koduru, <u>A. Kontogiannis</u>, R. Zabounidis, K. Sycara, and W. Kim.
+<br/> 
+_<font color="red">AAMAS 2027 (Findings)</font>_
+
+<br/>
 (2026) <i><b> 
 Online Learning on Hidden-Convex Losses via Algorithmic Equivalence: Optimal Regret, Geometric Barrier, and Bandit Feedback </b> </i> 
 <br/> 
