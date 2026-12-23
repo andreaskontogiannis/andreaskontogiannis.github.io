@@ -88,7 +88,7 @@ On The Complexity of Computing Nash Equilibria in Two-Player Colonel Blotto Game
 <br/> 
 V. Pollatos<sup>*</sup> and <u>A. Kontogiannis</u><sup>*</sup>.
 <br/> 
-_<font color="red">AAAI 2027</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
+_<font color="red">AAAI 2027</font>_ _<font color="purple">(Accepted for oral presentation)</font>_ [[paper]](https://arxiv.org/abs/2610.05956) 
 
 ### _<font color="MediumSeaGreen">Nonconvex optimization, saddle-point avoidance & complexity </font>_
 
