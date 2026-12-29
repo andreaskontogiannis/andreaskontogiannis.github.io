@@ -13,7 +13,7 @@ Below, I outline the main research pillars of my work.
 
 ### _<font color="MediumSeaGreen">Equilibrium computation & complexity </font>_
 
-This research pillar investigates the complexity of fundamental problems in algorithmic game theory and equilibrium complexity.
+This research pillar investigates the complexity of fundamental problems in algorithmic game theory, equilibrium complexity, and fixed point problems.
 
 <details class="research-toggle" markdown="1">
 <summary><span style="color:blue">Equilibrium Selection, Positive Index Nash Equilibria & PPADS</span> <span class="toggle-symbol"></span></summary>
@@ -66,6 +66,12 @@ In [(SODA 2027)](https://arxiv.org/abs/2607.10897), we proved that computing an 
 
 <u><strong>Publications</strong></u>
 
+- <i>
+The True Complexity of Gradient Descent </i> 
+<br/> 
+[αβ] <u>A. Kontogiannis</u>, I. Panageas, C. H. Papadimitriou, V. Pollatos, and J. Yan.
+<br/> 
+_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2612.45146) 
 - <i> Finding a Positive Index Nash Equilibrium is PPADS-Complete </i> 
 <br/> 
 [αβ] <u>A. Kontogiannis</u>, I. Panageas, V. Pollatos, and J. Yan.
@@ -117,12 +123,6 @@ We proved that the problem is *PLS-complete* both in constrained [(arXiv 2026)](
 
 <u><strong>Publications</strong></u>
 
-- <i>
-The True Complexity of Gradient Descent </i> 
-<br/> 
-[αβ] <u>A. Kontogiannis</u>, I. Panageas, C. H. Papadimitriou, V. Pollatos, and J. Yan.
-<br/> 
-_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2612.45146) 
 - <i>
 The Computational Complexity of Avoiding Strict Saddle Points in Constrained Optimization </i> 
 <br/> 
