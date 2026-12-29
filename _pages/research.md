@@ -118,6 +118,12 @@ We proved that the problem is *PLS-complete* both in constrained [(arXiv 2026)](
 <u><strong>Publications</strong></u>
 
 - <i>
+The True Complexity of Gradient Descent </b> </i> 
+<br/> 
+[αβ] <u>A. Kontogiannis</u>, I. Panageas, C. H. Papadimitriou, V. Pollatos, and J. Yan.
+<br/> 
+_<font color="orange">arXiv preprint</font>_ [[paper]](https://arxiv.org/abs/2612.45146) 
+- <i>
 The Computational Complexity of Avoiding Strict Saddle Points in Constrained Optimization </i> 
 <br/> 
 [αβ] <u>A. Kontogiannis</u>, I. Panageas, and V. Pollatos.
