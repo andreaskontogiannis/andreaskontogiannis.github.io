@@ -25,6 +25,7 @@ In general, my research lies at the interface of theoretical computer science wi
 * No-regret learning and learning in games
 
 ## Recent News
+- 2026.12: New paper on the computational complexity of gradient descent.
 - 2026.12: New paper on the complexity of constrained cubic regularization and quadratic programming.
 - 2026.12: One paper accepted at AAAI 2027 (Oral presentation).
 - 2026.10: New paper on the complexity of computing Nash equilibria in Colonel Blotto games.
