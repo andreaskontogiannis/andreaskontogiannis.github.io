@@ -118,7 +118,7 @@ We proved that the problem is *PLS-complete* both in constrained [(arXiv 2026)](
 <u><strong>Publications</strong></u>
 
 - <i>
-The True Complexity of Gradient Descent </b> </i> 
+The True Complexity of Gradient Descent </i> 
 <br/> 
 [αβ] <u>A. Kontogiannis</u>, I. Panageas, C. H. Papadimitriou, V. Pollatos, and J. Yan.
 <br/> 
